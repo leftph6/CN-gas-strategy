@@ -1,0 +1,25 @@
+# Paths relative to project root (directory containing run.py)
+data_dir: data
+output_dir: output
+model_dir: model
+
+symbols:
+  brent: "BZ=F"
+  wti: "CL=F"
+
+# Yahoo Finance history window for download
+download_period: "1y"
+interval: "1d"
+
+fetch_retries: 3
+retry_sleep_seconds: 2
+
+# Decision thresholds (Bang-Bang)
+prob_full_threshold: 0.6
+prob_min_threshold: 0.4
+
+# Failsafe: rolling CV = std/mean on 5d closes; above this forces FULL
+volatility_cv_threshold: 0.05
+
+# Optional macOS notification (osascript)
+notify_macos: false
